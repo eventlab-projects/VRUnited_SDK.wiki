@@ -1,4 +1,4 @@
-To add a scene in VRUnited, start by selecting the scene you want to import. For example, I have created this very simple scene with a red cube and a blue sphere. Create a new **GameObject** and add the **VRUSpawnerPoints** component to it. Now you can start adding spawn points to it. A **Spawn Point** indicates the position and rotation where the participants will appear when they enter the room. In that case we have defined 2 spawn points. Mark the scene as **Addressable**. 
+To add a scene in VRUnited, start by selecting the scene you want to import. For example, I have created this very simple scene with a red cube and a blue sphere. Create a new **GameObject** and add the **VRUSpawnerPoints** component to it. Now you can start adding spawn points to it. A **Spawn Point** indicates the position and rotation where the participants will appear when they enter the room. In that case we have defined 2 spawn points. Mark the scene as **Addressable** in the inspector window. 
 
 [[img/AddressableProjects/AddressableAssets/addScene000a.png]]
 
