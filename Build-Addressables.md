@@ -1,1 +1,11 @@
-das
+Once you have defined your addressable assets, it is time to build and distribute them, so they will be available by anybody using VRUnited. To do so, open the Addressables Groups window, which is located at Window > Asset Management > Addressables > Groups. 
+
+[[img/AddressableProjects/AddressableAssets/setup001.png]]
+
+Select Build > New Build > Default Build Script. 
+
+
+
+Once it is finished, you will see that a new folder called ServerData has been created in the root of your project. And inside ServerData, you will find the addressables build you have done for the current build platform. 
+
+Take into account that Addressables are platform dependant, so if you are supporting multiple platforms, you have to switch the platform in your Unity project and repeat the build process for the new platform. 
