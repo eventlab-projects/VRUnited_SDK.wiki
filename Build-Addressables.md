@@ -4,7 +4,7 @@ Once you have defined your addressable assets, it is time to build and distribut
 
 Select _Build > New Build > Default Build Script_. 
 
-
+[[img/AddressableProjects/Build/00.png]]
 
 Once it is finished, you will see that a new folder called ServerData has been created in the root of your project. And inside ServerData, you will find the addressables build you have done for the current build platform. 
 
