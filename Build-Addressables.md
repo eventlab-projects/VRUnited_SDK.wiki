@@ -8,4 +8,6 @@ Select _Build > New Build > Default Build Script_.
 
 Once it is finished, you will see that a new folder called ServerData has been created in the root of your project. And inside ServerData, you will find the addressables build you have done for the current build platform. 
 
+[[img/AddressableProjects/Build/01.png]]
+
 Take into account that Addressables are platform dependant, so if you are supporting multiple platforms, you have to switch the platform in your Unity project and repeat the build process for the new platform. 
