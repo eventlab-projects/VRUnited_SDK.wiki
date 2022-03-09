@@ -6,3 +6,5 @@ This architecture has many advantages on the scope of this project:
 1. The main project only needs to be rebuilt and redistributed once there is a change on the main networking logic. 
 2. Each addressable project is independent to the other ones and a change on a project only affects that project. 
 3. It is a highly scalable architecture as people can add new addressable projects with custom avatars and scenes and use them in VRUnited, without the need of rebuilding and redistributing the main project. 
+
+So the main way of extending VRUnited is by creating new **Addressable Projects**. 
