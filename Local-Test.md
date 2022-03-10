@@ -5,3 +5,5 @@ You can locally test your **Addressable Project** in VRUnited locally before upl
 2. Copy the VRUnited build corresponding to your system in the root folder containing the **AddressableProjects** folder.  
 
 [[img/AddressableProjects/LocalTest/00.png]]
+
+3. Now simply execute the VRUnited build. If everything has been done correctly, 
