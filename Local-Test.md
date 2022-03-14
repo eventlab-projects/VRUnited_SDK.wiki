@@ -2,7 +2,7 @@ You can locally test your **Addressable Project** in VRUnited locally before upl
 
 1. First of all, your addressable projects needs to be contained in a folder named **AddressableProjects**. 
 
-2. Download the latest [VRUnited build](https://github.com/eventlab-projects/VRUnited/releases/) and copy the build corresponding to your system in the root folder containing the **AddressableProjects** folder.  
+2. Download the latest [VRUnited build](https://github.com/eventlab-projects/VRUnited_Builds/releases/) and copy the build corresponding to your system in the root folder containing the **AddressableProjects** folder.  
 
 [[img/AddressableProjects/LocalTest/00.png]]
 
