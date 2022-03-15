@@ -6,4 +6,5 @@ You can locally test your **Addressable Project** in VRUnited before uploading i
 
 [[img/AddressableProjects/LocalTest/00.png]]
 
-3. Now simply execute the VRUnited build. If everything has been done correctly, 
+Now simply execute the VRUnited build. If everything has been done correctly, you will see that you can unlock your new avatars (if any has been defined in the project) by introducing the corresponding avatar code in the _Avatar Selector_ screen:
+
