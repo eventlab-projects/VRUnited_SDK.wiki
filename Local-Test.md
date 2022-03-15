@@ -1,4 +1,4 @@
-You can locally test your **Addressable Project** in VRUnited locally before uploading it to the server where it will be publicly accessible. To do so, proceed as follows:
+You can locally test your **Addressable Project** in VRUnited locally before uploading it to the server where it will be publicly accessible. This only works on the **desktop platform** (with or without VR). To do so, proceed as follows:
 
 1. First of all, your addressable projects needs to be contained in a folder named **AddressableProjects**. 
 
