@@ -3,4 +3,5 @@
   <li>[[Adding Scenes]]</li>
   <li>[[Build Addressables]]</li>
   <li>[[Local Test]]</li>
+  <li>[[Content Distribution]]</li>
 </ul>
