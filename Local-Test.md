@@ -8,3 +8,15 @@ You can locally test your **Addressable Project** in VRUnited before uploading i
 
 Now simply execute the VRUnited build. If everything has been done correctly, you will see that you can unlock your new avatars (if any has been defined in the project) by introducing the corresponding avatar code in the _Avatar Selector_ screen:
 
+[[img/AddressableProjects/LocalTest/01.png]]
+
+If you proceed to create a room, you will see that now you are able to select the new scene that you have added. 
+
+[[img/AddressableProjects/LocalTest/02.png]]
+
+And if you select that scene, the scene should load and the avatar should appear on the first spawning point, with the given position and rotation. 
+
+[[img/AddressableProjects/LocalTest/03.png]]
+
+If your avatar and/or scene does not appear, doublecheck that you have setup your Addressable Project correctly. Also check if there is any information in the [log file](https://docs.unity3d.com/Manual/LogFiles.html) that could help you to find the source of the error. 
+
