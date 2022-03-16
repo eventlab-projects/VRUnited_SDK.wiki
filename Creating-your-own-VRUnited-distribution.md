@@ -1,6 +1,6 @@
 There are two main scenarios which requires you to create a custom VRUnited distribution:
 
-* [[Case 1:|Defining the Addressables server]] You want to use your own server for content distribution, i.e., where the Addressables data generated is stored. This way, you manage which assets (Avatars and Scenes) the users using your distribution will have access to. 
+* **[[Case 1:|Defining the Addressables server]]** You want to use your own server for content distribution, i.e., where the Addressables data generated is stored. This way, you manage which assets (Avatars and Scenes) the users using your distribution will have access to. 
 
 * **Case 2:** You want to introduce custom scripts in your scenes. The main limitation of Unity's Addressables system is that scripts and dlls cannot be marked as Addressables. If the scene you are creating has custom scripts (other than the ones contained in the VRUnited SDK), those scripts need to be included in the main VRUnited project as well. 
 
