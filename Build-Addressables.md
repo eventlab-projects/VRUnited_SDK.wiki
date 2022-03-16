@@ -18,7 +18,7 @@ Take into account that, before making a full build, first **you should manually 
 
 ## Making an update build
 
-This solution makes more sense when you have already deployed your Addressable Project in VRUnited. An **update build** is basically a differential build of the previous one. Therefore, you have done a full build at least once. 
+This solution makes more sense when you have already deployed your Addressable Project in VRUnited. An **update build** is basically a differential build of the previous one. This way, the required data to be downloaded by the client is significantly reduced. To perform an update build, it is necessary that you have done a full build at least once. 
 
 ## IMPORTANT!!!
 
