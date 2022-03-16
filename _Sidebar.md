@@ -6,6 +6,9 @@
   <li>[[Build Addressables]]</li>
   <li>[[Local Test]]</li>
   <li>[[Content Distribution]]</li>
-  <li>[[Creating your own VRUnited distribution]]</li>
 </ul>
+  <li>[[Creating your own VRUnited distribution]]</li>
+  <ul>
+    <li>[[Defining the Addressables server]]</li>
+  </ul>
 </ul>
