@@ -1,1 +1,1 @@
-Before proceeding to distribution, 
+Before proceeding to distribute your content, please make sure that you have [[locally tested|Local Test]] 
