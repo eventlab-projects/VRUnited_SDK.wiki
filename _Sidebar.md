@@ -4,4 +4,5 @@
   <li>[[Build Addressables]]</li>
   <li>[[Local Test]]</li>
   <li>[[Content Distribution]]</li>
+  <li>[[Extending VRUnited Logic]]</li>
 </ul>
