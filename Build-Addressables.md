@@ -22,6 +22,10 @@ This solution makes more sense when you have already deployed your Addressable P
 
 [[img/AddressableProjects/Build/02.png]]
 
+Locate the _addressables_content_state.bin_ file produced by the build you are updating. The default location is in your _Assets/AddressableAssetsData/TargetPlatform_ folder.
+
+[[img/AddressableProjects/Build/03.png]]
+
 ## IMPORTANT!!!
 
 Take into account that **Addressables are platform dependant**, so if you are supporting multiple platforms, you have to switch the platform in your Unity project and repeat the build process for the new platform. 
