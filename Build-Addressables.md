@@ -6,7 +6,7 @@ Now you have 2 options: either you [make a full build](#making-a-full-build) or 
 
 ## Making a full build
 
-This method is recommended when you are locally testing the Addressables project, before distributing it. Take into account that each time you do a full build, first **you should manually remove the previous build data**, i.e., the contents of the folder _ServerData_, which is located at the root folder of the project. To do a full build, select _Build > New Build > Default Build Script_ on the Addresables groups window.
+This method is recommended when you are locally testing the Addressables project, before distributing it. Take into account that each time you do a full build, first **you should manually remove the previous build data**, i.e., the contents of the folder _ServerData_, which is located at the root folder of the project. To do a full build, select _Build > New Build > Default Build Script_ on the Addressables groups window.
 
 [[img/AddressableProjects/Build/00.png]]
 
