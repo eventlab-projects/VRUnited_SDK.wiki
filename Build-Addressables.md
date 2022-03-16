@@ -16,6 +16,10 @@ Once it is finished, you will see that a new folder called **ServerData** has be
 
 Take into account that, before making a full build, first **you should manually remove the previous build data** (if any), i.e., the contents of the _ServerData_ folder. 
 
+## Making an update build
+
+This solution makes more sense when you have already deployed your Addressable Project in VRUnited. An **update build** is basically a differential build of the previous one. Therefore, you have done a full build at least once. 
+
 ## IMPORTANT!!!
 
 Take into account that **Addressables are platform dependant**, so if you are supporting multiple platforms, you have to switch the platform in your Unity project and repeat the build process for the new platform. 
