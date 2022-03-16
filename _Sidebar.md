@@ -4,5 +4,5 @@
   <li>[[Build Addressables]]</li>
   <li>[[Local Test]]</li>
   <li>[[Content Distribution]]</li>
-  <li>[[Extending VRUnited Logic]]</li>
+  <li>[[Creating your own VRUnited distribution]]</li>
 </ul>
