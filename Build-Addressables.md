@@ -1,8 +1,10 @@
-Once you have defined your addressable assets, it is time to build and distribute them, so they will be available by anybody using VRUnited. To do so, open the Addressables Groups window, which is located at _Window > Asset Management > Addressables > Groups_. 
+Once you have defined your addressable assets, it is time to build and distribute them, so they will be available by anybody using VRUnited. To do so, open the _Addressables Groups_ window, which is located at _Window > Asset Management > Addressables > Groups_. 
 
 [[img/AddressableProjects/AddressableAssets/setup001.png]]
 
-Select _Build > New Build > Default Build Script_. 
+Select _Build > New Build > Default Build Script_. Now you have 2 options: either you [make a full build](#making-a-full-build) 
+
+## Making a full build
 
 [[img/AddressableProjects/Build/00.png]]
 
