@@ -20,6 +20,8 @@ Take into account that, before making a full build, first **you should manually 
 
 This solution makes more sense when you have already deployed your Addressable Project in VRUnited. An **update build** is basically a differential build of the previous one. This way, the required data to be downloaded by the client is significantly reduced. To perform an update build, it is necessary that you have done a full build at least once. Select _Build > Update a previous build_. 
 
+[[img/AddressableProjects/Build/02.png]]
+
 ## IMPORTANT!!!
 
 Take into account that **Addressables are platform dependant**, so if you are supporting multiple platforms, you have to switch the platform in your Unity project and repeat the build process for the new platform. 
