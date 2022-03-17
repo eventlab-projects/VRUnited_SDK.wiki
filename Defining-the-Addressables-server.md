@@ -4,4 +4,4 @@ By default, it contains two paths, one local, pointing to a folder at the same l
 
 The local path is used mainly in the development stage, when we are building and constructing the addressable project. Once we are happy and want to distribute it, we upload the ServerData to the remote server. 
 
-So to test it locally, you have to copy the ServerData folder into a folder inside the AddressableProjects.
+So to test it locally, you have to copy the **ServerData** folder into a folder inside the **AddressableProjects**, as described in [[Local Test]].
