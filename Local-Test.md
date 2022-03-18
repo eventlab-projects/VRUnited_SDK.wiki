@@ -14,7 +14,7 @@ Now the process is slightly different if we are going to test the application in
 
 5. Download the latest [VRUnited build](https://github.com/eventlab-projects/VRUnited_Builds/releases/) and copy the build corresponding to your system in the root folder created at step 1, next to the **AddressableProjects** folder. 
 
-[[img/AddressableProjects/LocalTest/01.png]]
+[[img/AddressableProjects/LocalTest/00.png]]
 
 ## Quest
 
