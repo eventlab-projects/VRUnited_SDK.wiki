@@ -2,6 +2,8 @@ You can locally test your **Addressable Project** in VRUnited before uploading i
 
 Now the process is slightly different if we are going to test the application in a desktop platform (with or without VR) or a mobile platform. 
 
+# Setup
+
 ## Desktop
 
 1. Create a folder at a place of your election. 
@@ -31,6 +33,9 @@ To perform a local test in **desktop platform** (with or without VR), proceed as
 2. Download the latest [VRUnited build](https://github.com/eventlab-projects/VRUnited_Builds/releases/) and copy the build corresponding to your system in the root folder containing the **AddressableProjects** folder.  
 
 [[img/AddressableProjects/LocalTest/00.png]]
+
+***
+# Execution
 
 Now simply execute the VRUnited build. If everything has been done correctly, you will see that you can unlock your new avatars (if any has been defined in the project) by introducing the corresponding avatar code in the _Avatar Selector_ screen:
 
