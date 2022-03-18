@@ -1,8 +1,8 @@
 You can locally test your **Addressable Project** in VRUnited before uploading it to the server where it will be publicly accessible. First of all, Download the latest [VRUnited build](https://github.com/eventlab-projects/VRUnited_Builds/releases/). 
 
 Now the process is slightly different if we are going to test the application in a desktop platform (with or without VR) or a mobile platform. 
-***
 
+* * 
 
 ## Desktop
 
