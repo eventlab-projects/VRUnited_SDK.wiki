@@ -1,4 +1,20 @@
-You can locally test your **Addressable Project** in VRUnited before uploading it to the server where it will be publicly accessible. This only works on the **desktop platform** (with or without VR). To do so, proceed as follows:
+You can locally test your **Addressable Project** in VRUnited before uploading it to the server where it will be publicly accessible. 
+
+## Desktop
+
+1. Create a folder at a place of your election. 
+
+2. Inside that folder, create a new folder called **AddressableProjects**. 
+
+## Quest
+
+1. Connect your _Quest_ device to your computer using the USB-C cable. The device should appear on the windows explorer. 
+
+[[img/AddressableProjects/LocalTest/q00.png]]
+
+2. Use the windows explorer to access the device. Create a folder called **AddressableProjects** in the root folder of the device. 
+
+To perform a local test in **desktop platform** (with or without VR), proceed as follows:
 
 1. First of all, your addressable projects need to be contained in a folder named **AddressableProjects**. 
 
