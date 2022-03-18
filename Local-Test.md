@@ -2,7 +2,7 @@ You can locally test your **Addressable Project** in VRUnited before uploading i
 
 Now the process is slightly different if we are going to test the application in a desktop platform (with or without VR) or a mobile platform. 
 
-* * 
+* * [[img/AddressableProjects/LocalTest/01.png]]
 
 ## Desktop
 
