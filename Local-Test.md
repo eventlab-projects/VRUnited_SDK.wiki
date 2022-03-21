@@ -20,7 +20,9 @@ The setup process is slightly different if we are going to test the application 
 
 ## Quest
 
-1. Connect your _Quest_ device to your computer using the USB-C cable. The device should appear on the windows explorer. 
+1. Connect your _Quest_ device to your computer using the USB-C cable. The device should appear on the windows explorer, on the contrary follow the steps in [troubleshooting](troubleshooting) section. 
+
+### Troubleshooting
 
 [[img/AddressableProjects/LocalTest/q00.png]]
 
