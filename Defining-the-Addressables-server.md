@@ -2,7 +2,9 @@ If you open the _VRUnited_Main_ project and open the _PhotonGameLogic_ scene, yo
 
 [[img/CustomDistribution/case1/00.png]]
 
-By default, it contains two paths, one local, pointing to a folder at the same level than the VRUnited_Main project and one remote that it is pointing to the remote root folder where the ServerData is stored. 
+By default, it contains 3 paths:
+* **../AddressableProjects**: This one is used 
+, one local, pointing to a folder at the same level than the VRUnited_Main project and one remote that it is pointing to the remote root folder where the ServerData is stored. 
 
 The local path is used mainly in the development stage, when we are building and constructing the addressable project. Once we are happy and want to distribute it, we upload the ServerData to the remote server. 
 
