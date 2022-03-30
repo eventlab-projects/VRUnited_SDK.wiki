@@ -3,11 +3,12 @@ If you open the _VRUnited_Main_ project and open the _PhotonGameLogic_ scene, yo
 [[img/CustomDistribution/case1/00.png]]
 
 By default, it contains 3 paths:
-* **../AddressableProjects**: This one is used 
-, one local, pointing to a folder at the same level than the VRUnited_Main project and one remote that it is pointing to the remote root folder where the ServerData is stored. 
+* **../AddressableProjects**: This path is used when [[locally testing|Local Test]] your _AddressableProjects_ in _Desktop_ platforms. 
+* **../../AddressableProjects**: This path is used when [[locally testing|Local Test]] your _AddressableProjects_ in _Android_ based platforms. 
+* **http://ramonoliva.com/vrunited**: This is the default remote public server used for VRUnited content distribution.
 
-The local path is used mainly in the development stage, when we are building and constructing the addressable project. Once we are happy and want to distribute it, we upload the ServerData to the remote server. 
+[[img/CustomDistribution/case1/01.png]]
 
-So to test it locally, you have to copy the **ServerData** folder into a folder inside the **AddressableProjects**, as described in [[Local Test]].
+If you want to use your own server to store the data, simply change the entry corresponding to the remote server and set the URL of the remote root folder that will contain the **ServerData** of your Addressable Projects. As an example, the structure of the default server. 
 
-If you want to use your own server to store the data, simply change the entry corresponding to the remote server (or add a new entry) and set the URL of the remote root folder that will contain the **ServerData** of your Addressable Projects.
+
