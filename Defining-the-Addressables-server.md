@@ -15,3 +15,7 @@ We have a folder for each _AddressableProject_. Also, we have to upload here the
 
 [[img/CustomDistribution/case1/02.png]]
 
+If we look at each _AddressableProject_ folder, we will see that it basically contains the contents of the local _ServerData_ folder. 
+
+[[img/CustomDistribution/case1/03.png]]
+
