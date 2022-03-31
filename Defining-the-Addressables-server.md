@@ -7,7 +7,7 @@ By default, it contains 3 paths:
 * **../../AddressableProjects**: This path is used when [[locally testing|Local Test]] your _AddressableProjects_ in _Android_ based platforms. 
 * **http://ramonoliva.com/vrunited**: This is the default remote public server used for VRUnited content distribution.
 
-If you want to use your own server to store the data, simply change the entry corresponding to the remote server and set the URL of the remote root folder that will contain the **ServerData** of your Addressable Projects. As an example, the structure of the default server.
+If you want to use your own server to store the data, simply change the entry corresponding to the remote server and set the URL of the remote root folder that will contain the **ServerData** of your Addressable Projects. As an example, here we show the structure of the default server.
 
 [[img/CustomDistribution/case1/01.png]]
 
