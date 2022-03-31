@@ -10,4 +10,8 @@ If we look at the contents of these packages, we will see that they basically co
 
 [[img/CustomDistribution/case2/01.png]]
 
-In that specific case, the **VRUnited.Custom.Restaurant** is a very basic package that mainly contains the scripts needed to interact with the food on the table. But the logic and the scripts could be arbitrarily complex. 
+In that specific case, the **VRUnited.Custom.Restaurant** is a very basic package that mainly contains the scripts needed to interact with the food on the table. But the logic and the scripts could be arbitrarily complex. Remember also that you will need to create one (or multiple) assembly, and you will need to define its dependencies on other packages, if any. For more information, please refer to the official Unity documentation on [custom packages](https://docs.unity3d.com/Manual/CustomPackages.html). 
+
+[[img/CustomDistribution/case2/02.png]]
+
+This package is also included in the corresponding _AddressableProject_. In order to be sure that both, the _AddressableProject_ and the _VRUnited_ main project have the same package version, tha package (in that case **VRUnited.Custom.Restaurant**) is defined as a [git submodule](https://git-scm.com/book/en/v2/Git-Tools-Submodules) in both projects. We use [TortoiseGit](https://tortoisegit.org/) as a git client, as we find it is very easy to use and intuitive, but it is up to you to decide which git client you want to use or you feel more confortable with. 
