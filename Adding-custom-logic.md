@@ -2,3 +2,7 @@ The main limitation of _Unity's Addressable_ system is that scripts and dlls can
 
 So in short, any new script introduced in your _AddressableProjects_ needs to be included also into your _VRUnited_ main project distribution. There are multile ways of doing this, you can just copy the scripts from your _AddressableProject_ to your _VRUnited_ main project, but in the official _VRUnited_ implementation, we create a new [custom Unity package](https://docs.unity3d.com/Manual/CustomPackages.html) for each _AddressableProject_ that will contain the code of that project. Let's see how it looks on the official _VRUnited_ distribution. 
 
+Open the _VRUnited_ main project and, in the _Project_ window, in the _Packages_ section, you will see that there are several packages starting with **VRUnited.Custom...**. These packages contain the new scripts corresponding to that specific _AddressableProject_. 
+
+[[img/CustomDistribution/case2/00.png]]
+
