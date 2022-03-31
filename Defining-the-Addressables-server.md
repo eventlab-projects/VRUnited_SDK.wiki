@@ -19,3 +19,4 @@ If we look at each _AddressableProject_ folder, we will see that it basically co
 
 [[img/CustomDistribution/case1/03.png]]
 
+So your remote server will require a similar structure. Also remember to add also the **discovercatalogs.php** script or it won't be possible to find the _AddressableProjects_. 
