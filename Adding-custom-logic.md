@@ -9,3 +9,5 @@ Open the _VRUnited_ main project and, in the _Project_ window, in the _Packages_
 If we look at the contents of these packages, we will see that they basically contain the new scripts corresponding to that specific _AddressableProject_. 
 
 [[img/CustomDistribution/case2/01.png]]
+
+In that specific case, the **VRUnited.Custom.Restaurant** package contains the scripts needed to interact with the food on the table. 
