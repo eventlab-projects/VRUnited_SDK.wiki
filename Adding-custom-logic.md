@@ -14,3 +14,4 @@ In that specific case, the **VRUnited.Custom.Restaurant** is a very basic packag
 
 [[img/CustomDistribution/case2/02.png]]
 
+This package is also included in the corresponding _AddressableProject_. In order to be sure that both, the _AddressableProject_ and the _VRUnited_ main project have the same package version, tha package (in that case **VRUnited.Custom.Restaurant**) is defined as a [git submodule](https://git-scm.com/book/en/v2/Git-Tools-Submodules) in both projects. We use [TortoiseGit](https://tortoisegit.org/) as a git client, as we find it is very easy to use and intuitive, but it is up to you to decide which git client you want to use or you feel more confortable with. 
