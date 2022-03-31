@@ -10,4 +10,4 @@ If we look at the contents of these packages, we will see that they basically co
 
 [[img/CustomDistribution/case2/01.png]]
 
-In that specific case, the **VRUnited.Custom.Restaurant** package contains the scripts needed to interact with the food on the table. 
+In that specific case, the **VRUnited.Custom.Restaurant** is a very basic package that mainly contains the scripts needed to interact with the food on the table. But the logic and the scripts could be arbitrarily complex. 
