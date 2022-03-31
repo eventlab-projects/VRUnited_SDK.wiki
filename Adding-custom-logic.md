@@ -1,1 +1,3 @@
-a
+The main limitation of _Unity's Addressable_ system is that scripts and dlls cannot be marked as _Addressables_. The reason behind this is that all the code of a Unity application need to be compiled into assemblies and it is not possible to load compiled assemblies at runtime dinamically. This guarantees that an external user cannot include unwanted behaviour into your application. 
+
+So in short, any new code introduced in your _AddressableProjects_ needs to be included also into your _VRUnited_ main project distribution. 
