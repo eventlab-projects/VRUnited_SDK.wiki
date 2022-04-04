@@ -7,7 +7,7 @@ By default, it contains 3 paths:
 * **../../AddressableProjects**: This path is used when [[locally testing|Local Test]] your _AddressableProjects_ in _Android_ based platforms. 
 * **http://ramonoliva.com/vrunited**: This is the default remote public server used for VRUnited content distribution.
 
-The order is important here. So the application looks for the first path containing a set of valid addressables and loads the addressable assets (avatars and scenes) from that path and the following paths are ignored. This is why on the [[local test section|Local Test#IMPORTANT!!!], we say that you have to remove the _AddressableProjects_ folder after locally testing your projects, because as it is defined by default local paths have priority over remote paths. 
+The order is important here. So the application looks for the first path containing a set of valid addressables and loads the addressable assets (avatars and scenes) from that path and the following paths are ignored. This is why on the [[local test section|Local Test#IMPORTANT!!!]], we say that you have to remove the _AddressableProjects_ folder after locally testing your projects, because as it is defined by default local paths have priority over remote paths. 
 
 If you want to use your own server to store the data, simply change the entry corresponding to the remote server and set the URL of the remote root folder that will contain the **ServerData** of your Addressable Projects. As an example, here we show the structure of the default server.
 
