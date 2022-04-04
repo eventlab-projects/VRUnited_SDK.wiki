@@ -40,7 +40,11 @@ If you cannot see your _Quest_ in the windows explorer, follow these steps:
 
 1. Make sure that your device is in [developer mode](https://developer.oculus.com/documentation/native/android/mobile-device-setup/). 
 
-2. 
+2. Put on your _Quest_ and go to _Settings > System > Developer_ and enable _USB Connection Dialog_. 
+
+[[img/AddressableProjects/LocalTest/q02.png]]
+[[img/AddressableProjects/LocalTest/q03.png]]
+[[img/AddressableProjects/LocalTest/q04.png]]
 
 # Execution
 
