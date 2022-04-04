@@ -69,3 +69,7 @@ And if you select that scene, the scene should load and the avatar should appear
 
 If your avatar and/or scene does not appear, doublecheck that you have setup your Addressable Project correctly. Also check if there is any information in the [log file](https://docs.unity3d.com/Manual/LogFiles.html) that could help you to find the source of the error. 
 
+# IMPORTANT!!!
+
+After testing your projects, you have to delete (or rename) the _AddressableProjects_ folder that you have created on this testing stage. This is because if _VRUnited_ finds the local _AddressableProjects_ folder on your device, it will use the assets (avatars and scenes) defined on those local projects instead of using the assets from the remote server.  
+
