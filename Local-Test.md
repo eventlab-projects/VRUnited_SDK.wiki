@@ -4,6 +4,9 @@ You can locally test your **Addressable Project** in VRUnited before uploading i
 
 The setup process is slightly different if we are going to test the application in a desktop platform (with or without VR) or a mobile platform. 
 
+* [Desktop](#desktop)
+* [Quest](#quest)
+
 ## Desktop
 
 1. Create a folder at a place of your election. 
