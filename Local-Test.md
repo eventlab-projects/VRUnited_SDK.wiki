@@ -46,6 +46,10 @@ If you cannot see your _Quest_ in the windows explorer, follow these steps:
 [[img/AddressableProjects/LocalTest/q03.png]]
 [[img/AddressableProjects/LocalTest/q04.png]]
 
+3. Connect again your _Quest_ to the computer. Put on your _Quest_ and allow access to data on the pop up window that will appear. 
+
+[[img/AddressableProjects/LocalTest/q05.png]]
+
 # Execution
 
 Now simply execute the VRUnited build. If everything has been done correctly, you will see that you can unlock your new avatars (if any has been defined in the project) by introducing the corresponding avatar code in the _Avatar Selector_ screen:
