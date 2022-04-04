@@ -18,4 +18,4 @@ This package is also included in the corresponding _AddressableProject_. In orde
 
 [[img/CustomDistribution/case2/03c.png]]
 
-As we have said it earlier, this is how we manage the _VRUnited_ main project will have the custom scripts introduced by the _AddressableProjects_ and that they are at the same version. But it is not mandatory to do it that way, you can simply copy the scripts from the _AddressableProjects_ to the _VRUnited_ main project and to manually keep track of the changes, but at the end, the idea is that any new script introduced by an _AddressableProject_ must be contained also in the _VRUnited_ main project.  
+As we have said earlier, this is how we manage that the _VRUnited_ main project will have the custom scripts introduced by the _AddressableProjects_ and that they are at the same version. But it is not mandatory to do it that way, you can simply copy the scripts from the _AddressableProjects_ to the _VRUnited_ main project and manually keep track of the changes, but at the end, the idea is that any new script introduced by an _AddressableProject_ must be contained also in the _VRUnited_ main project.  
