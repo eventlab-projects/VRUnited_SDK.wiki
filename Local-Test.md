@@ -6,6 +6,7 @@ The setup process is slightly different if we are going to test the application 
 
 * [Desktop](#desktop)
 * [Quest](#quest)
+* [Pico](#pico)
 
 ## Desktop
 
