@@ -46,7 +46,7 @@ If you cannot see your _Quest_ in the windows explorer, follow these steps:
 [[img/AddressableProjects/LocalTest/q03.png]]
 [[img/AddressableProjects/LocalTest/q04.png]]
 
-3. Connect again your _Quest_ to the computer. Put on your _Quest_ and allow access to data on the pop up window that will appear. 
+3. Connect again your _Quest_ to the computer. Put on your _Quest_ and allow access to data on the pop up window that will appear. Now your device should appear on the windows explorer. 
 
 [[img/AddressableProjects/LocalTest/q05.png]]
 
