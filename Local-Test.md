@@ -27,7 +27,7 @@ The setup process is slightly different if we are going to test the application 
 
 [[img/AddressableProjects/LocalTest/q00.png]]
 
-2. Use the windows explorer to access the device. Create a folder called **AddressableProjects** in the root folder of the device. 
+2. Use the windows explorer to access the device. Create a folder called **AddressableProjects** in the following path: **Android > data > com.EventLab.VRUnited > files**. If any folder in the path is missing, just manually create it.  
 
 [[img/AddressableProjects/LocalTest/q01.png]]
 
