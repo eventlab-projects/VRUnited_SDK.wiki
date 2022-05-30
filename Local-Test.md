@@ -27,7 +27,7 @@ The setup process is slightly different if we are going to test the application 
 
 [[img/AddressableProjects/LocalTest/q00.png]]
 
-2. Use the windows explorer to access the device. Create a folder called **AddressableProjects** in the following path: **Android > data > com.EventLab.VRUnited > files**. If any folder in the path is missing, just manually create it.  
+2. Use the windows explorer to access the device. Create a folder called **AddressableProjects** in the following path: **Android > data > com.EventLab.VRUnited > files**. If any folder in the path is missing, just manually create it. Also notice that if you uninstall VRUnited, this folder and all its conents are automatically removed. So you need to do this process again. So it is recommended to just install over the previous application instead of uninstalling it, except if you need to do it for any major reason.  
 
 [[img/AddressableProjects/LocalTest/q01.png]]
 
