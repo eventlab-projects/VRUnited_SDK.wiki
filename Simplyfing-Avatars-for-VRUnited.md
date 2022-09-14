@@ -8,3 +8,6 @@ Then on the upper menu, select _QuickVR > QuickLOD > MeshSplitter_, and in the _
 
 [[img/SimplifyAvatars/01.png]]
 
+If everything goes right, you will end up with a new avatar on the scene with the same name of the original one and the suffix _SPLITTED_MERGED. This is your simplified avatar ready to use for _VRUnited_. You can set the avatars side to side and switch to _Shaded Wireframe_ view to make an idea of the simplification process performed. 
+
+[[img/SimplifyAvatars/02.png]]
