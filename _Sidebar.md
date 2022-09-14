@@ -12,4 +12,5 @@
     <li>[[Defining the Addressables server]]</li>
     <li>[[Adding custom logic]]</li>
   </ul>
+  <li>[[Simplyfing Avatars for VRUnited]]</li>
 </ul>
